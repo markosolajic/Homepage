@@ -1,0 +1,106 @@
+@import url('https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..800;1,400..800&family=Quintessential&display=swap');
+
+:root {
+    --base-color: #ffffff;
+    --text-color: #000000;
+    --primary-color: #ffc06e;
+    --secondary-color: #5687ffd1;
+    --color-1: #cfe2ff;
+    --color-2: #dedcdc;
+    --color-3: #ababab;
+    --bs-body-font-family: "EB Garamond", serif;
+    --bs-body-color: #000000;
+    --bs-body-font-size: large;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: var(--base-color);
+}
+
+h1, h2, h3 {
+    font-family: "Quintessential", serif;
+}
+
+nav {
+    background-color: var(--color-1);
+}
+
+nav a {
+    text-decoration: none;
+}
+.nav-link:hover {
+    text-decoration: underline;
+    text-underline-offset: 4px;
+    transform: scale(1.05);
+}
+
+.nav-link {
+    color: rgb(0 0 0 / 0.9);
+    transition: transform 0.15s ease;
+    display: inline-block;
+}
+
+#portrait {
+    max-width: 100%;
+    height: auto;
+    border-radius: 12px;
+    object-fit: cover;
+}
+
+h1 {
+    font-size: 2.5rem;
+}
+
+.cta-button {
+    text-decoration: none;
+    color: black;
+    background-color: var(--primary-color);
+    padding: .60em 1.25em;
+    border-radius: 12px;
+    font-weight: 600;
+    transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.cta-button:hover {
+    text-decoration:underline;
+    transform: scale(1.08);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.secondary {
+    background-color: var(--secondary-color);
+}
+
+.card {
+    border-radius: 12px;
+    transition: transform 0.2s ease;
+    background-color: var(--base-color);
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.interests {
+    background-color: var(--color-1);
+    border-radius: 12px;
+}
+
+.content-card {
+    background-color: var(--color-1);
+    border-radius: 12px;
+}
+
+@media (max-width: 575.98px) {
+    .content-card {
+        max-width: calc(100% - 2rem);
+        margin-left: auto;
+        margin-right: auto;
+    }
+}
