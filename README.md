@@ -8,7 +8,7 @@ This is my personal website, built with only HTML, CSS, JavaScript and Bootstrap
 
 ## How It Was Made
 
-I built this site from scratch as part of my CS50x journey and also for Hackclub Horizons. I only used plain HTML and CSS, with a bit of help from Bootstrap, and used JavaScript to handle form submissions directly to my email using EmailJS. The site is deployed and hosted using Vercel.
+I built this site from scratch as part of my CS50x journey. I only used plain HTML and CSS, with a bit of help from Bootstrap, and used JavaScript to handle form submissions directly to my email using EmailJS. The site is deployed and hosted using Vercel.
 
 ---
 
